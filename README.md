@@ -92,8 +92,8 @@ Also worked with: Django REST Framework, NumPy, Pandas, Matplotlib, and Monaco E
 <div align="center">
 
 <a href="https://github.com/ShivamNotfound">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ShivamNotfound&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShivamNotfound&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <img height="165" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="165" src="./profile/top-langs.svg" alt="Most used languages" />
 </a>
 
 <img src="https://streak-stats.demolab.com?user=ShivamNotfound&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
